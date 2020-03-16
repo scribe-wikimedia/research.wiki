@@ -19,3 +19,11 @@ https://stackoverflow.com/questions/4082966/what-are-the-alternatives-now-that-t
 
 WARNING: we did development using the free version, but to upgrade to the paid version (to do more than 100 searches), google forces you to turn off the "search the entire web but emphasize included sites" – Bryan Larsen Aug 11 '15 at 14:50
 
+
+# Azure Search (Bing)
+
+scribe search arabic portal:
+https://portal.azure.com/?quickstart=true#blade/HubsExtension/DeploymentDetailsBlade/overview/id/%2Fsubscriptions%2F00746f8e-c479-45df-9ee4-8b871d6ccb63%2FresourceGroups%2Fscribe-search%2Fproviders%2FMicrosoft.Resources%2Fdeployments%2FMicrosoft.CognitiveServicesBingSearch-v7/packageId/Microsoft.CognitiveServicesBingSearch-v7/packageIconUri/https%3A%2F%2Fcatalogartifact.azureedge.net%2Fpublicartifacts%2FMicrosoft.CognitiveServicesBingSearch-v7-1.0.115%2FMedium.png/primaryResourceId/%2Fsubscriptions%2F00746f8e-c479-45df-9ee4-8b871d6ccb63%2Fresourcegroups%2Fscribe-search%2Fproviders%2FMicrosoft.CognitiveServices%2Faccounts%2Fscibe-arabic
+
+API:
+https://dev.cognitive.microsoft.com/docs/services/f40197291cd14401b93a478716e818bf/operations/56b4447dcf5ff8098cef380d
