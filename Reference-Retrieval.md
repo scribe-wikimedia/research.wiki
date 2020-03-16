@@ -27,3 +27,6 @@ https://portal.azure.com/?quickstart=true#blade/HubsExtension/DeploymentDetailsB
 
 API:
 https://dev.cognitive.microsoft.com/docs/services/f40197291cd14401b93a478716e818bf/operations/56b4447dcf5ff8098cef380d
+
+Market codes:
+https://docs.microsoft.com/en-us/rest/api/cognitiveservices-bingsearch/bing-web-api-v7-reference#market-codes
