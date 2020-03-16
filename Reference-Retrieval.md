@@ -15,3 +15,7 @@ https://gadgets.ndtv.com/internet/news/internet-archives-wayback-machine-adds-ke
 
 Google Web search - converting custom search API to normal search
 https://stackoverflow.com/questions/4082966/what-are-the-alternatives-now-that-the-google-web-search-api-has-been-deprecated/11206266#11206266
+
+
+WARNING: we did development using the free version, but to upgrade to the paid version (to do more than 100 searches), google forces you to turn off the "search the entire web but emphasize included sites" – Bryan Larsen Aug 11 '15 at 14:50
+
